@@ -1,0 +1,14 @@
+google-generativeai
+elevenlabs
+opencv-python
+torch==2.3.1
+torchvision==0.18.1
+torchaudio==2.3.1
+librosa
+numpy
+scipy
+tqdm
+numba
+SpeechRecognition
+PyAudio
+ffpyplayer
